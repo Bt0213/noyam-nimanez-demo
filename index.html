@@ -1,116 +1,1170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NOYAM NIMANEZ - Tattoo, Bike, Car, Clothing | Roorkee</title>
-<meta name="description" content="NOYAM NIMANEZ Roorkee - Tattoo Studio Roorkee, Bike Modification Roorkee, Car Modification Roorkee, Clothing. Franchise Available.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=UnifrakturMaguntia&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#0a0a0a;color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden}
-.gothic{font-family:'Pirata One','UnifrakturMaguntia',cursive !important}
-.top{background:#ff0000;color:#fff;overflow:hidden;white-space:nowrap;padding:9px 0;font-size:12px;font-weight:800;letter-spacing:2px}
-.top span{display:inline-block;animation:marquee 18s linear infinite}
-@keyframes marquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
-header{padding:25px 15px 10px;text-align:center;background:#fff;color:#000}
-.logo-nn{font-family:'Inter',sans-serif;font-weight:900;font-size:100px;color:#ff0000;line-height:0.9;letter-spacing:-6px;display:inline-block;animation:nnFloat 2.5s ease-in-out infinite, nnGlow 2s ease-in-out infinite}
-@keyframes nnFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-10px) scale(1.05)}}
-@keyframes nnGlow{0%,100%{text-shadow:0 0 0px #ff0000}50%{text-shadow:0 0 25px #ff0000,0 0 45px #ff0000}}
-.logo-text{font-weight:900;font-size:32px;color:#ff0000;letter-spacing:2px;margin-top:5px}
-header p{color:#333;margin-top:8px;font-size:13px;font-weight:600}
-.hero{padding:60px 20px;text-align:center;background:radial-gradient(circle at center,#1a0000,#000 70%)}
-.hero h2{font-family:'Pirata One','UnifrakturMaguntia',cursive;font-size:62px;line-height:1.05;animation:fadeUp 1s ease}
-.hero h2 span{color:#d4af37}
-.hero p{color:#ccc;max-width:640px;margin:15px auto;line-height:1.7;animation:fadeUp 1.2s ease}
-@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-.btn{display:inline-block;background:#ff0000;color:#fff;padding:16px 32px;border-radius:50px;text-decoration:none;font-weight:800;margin:15px 8px 0;animation:btnPulse 2s infinite}
-@keyframes btnPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05);box-shadow:0 0 20px #ff0000}}
-.btn-gold{background:#d4af37;color:#000;animation:none}
-.wrap{max-width:1000px;margin:auto;padding:45px 18px}
-.kicker{text-align:center;color:#d4af37;font-size:12px;letter-spacing:3px;font-weight:700}
-.wrap h3{font-family:'Pirata One','UnifrakturMaguntia',cursive;font-size:48px;text-align:center;margin:10px 0 25px;letter-spacing:1px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.card{background:#1a1a1a;padding:26px;border-radius:20px;border:1px solid #333;transition:0.3s}
-.card:hover{transform:translateY(-8px);border-color:#ff0000;box-shadow:0 15px 30px rgba(255,0,0,.3)}
-.card span{font-size:32px;display:block;animation:iconBounce 2s infinite}
-@keyframes iconBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.card b{font-size:22px;display:block;margin:12px 0 8px;font-family:'Pirata One',cursive;letter-spacing:1px}
-.card p{font-size:14px;color:#aaa;line-height:1.7}
-.donation{background:linear-gradient(135deg,#1a1508,#0a0a0a);border:2px solid #ffd700;border-radius:24px;padding:32px;text-align:center;position:relative;overflow:hidden}
-.donation .coin{font-size:80px;line-height:1;display:inline-block;animation:coinSpin 4s linear infinite}
-@keyframes coinSpin{0%{transform:rotateY(0deg)}100%{transform:rotateY(360deg)}}
-.donation h3{color:#ffd700}
-.donation p{color:#bbb;font-size:14px;line-height:1.7;max-width:600px;margin:10px auto}
-.franchise{background:#ff0000;border-radius:24px;padding:32px;text-align:center;animation:franGlow 3s infinite}
-@keyframes franGlow{0%,100%{box-shadow:0 0 0px #ff0000}50%{box-shadow:0 0 30px #ff0000}}
-.franchise h3{color:#fff}
-.info{background:#fff;color:#111;border-radius:24px;padding:28px}
-.info h3{color:#111;font-family:'Inter',sans-serif;font-size:28px}
-.info p{margin:10px 0;font-size:15px;line-height:1.6}
-footer{text-align:center;padding:22px;color:#666;font-size:13px}
-@media(max-width:650px){.grid{grid-template-columns:1fr}.hero h2{font-size:40px}.logo-nn{font-size:75px}.logo-text{font-size:24px}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>NOYAM NIMANEZ | Tattoo Studio, Bike & Car Modification, Streetwear — Roorkee</title>
+  <meta name="description" content="NOYAM NIMANEZ Roorkee — Flagship Tattoo Studio, Custom Bike Modification, Car Modification & Wrapping, Limited Streetwear Drops, and Franchise Opportunities. Expanding to Delhi." />
+  <meta name="keywords" content="Tattoo Studio Roorkee, Bike Modification Roorkee, Car Modification Roorkee, NOYAM NIMANEZ, Custom Streetwear, Franchise" />
+  <meta name="theme-color" content="#070707" />
+
+  <!-- Century Gothic Mobile Geometric Fallback (Questrial) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet" />
+
+  <!-- GSAP 3 + ScrollTrigger (100% Free Commercial CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- LocalBusiness JSON-LD Schema for Roorkee SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "NOYAM NIMANEZ",
+    "url": "https://noyam-nimanez-demo.vercel.app/",
+    "description": "Roorkee flagship custom lifestyle house featuring Tattoo Studio, Bike Modification, Car Modification, Limited Streetwear, and Franchise partnerships.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Roorkee",
+      "addressRegion": "Uttarakhand",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["Roorkee", "Haridwar", "Dehradun", "Delhi"],
+    "knowsAbout": [
+      "Tattoo Studio Roorkee",
+      "Custom Tattoo & Cover-Up",
+      "Bike Modification Roorkee",
+      "Car Modification Roorkee",
+      "Car Wrapping & Custom Interiors",
+      "Limited Streetwear Clothing"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-black: #070707;
+      --bg-card: #101012;
+      --bg-elevated: #161619;
+      --red: #E50914;
+      --red-bright: #FF1E27;
+      --red-glow: rgba(229, 9, 20, 0.55);
+      --gold: #D4AF37;
+      --gold-light: #FCE27C;
+      --gold-dark: #996515;
+      --white: #FFFFFF;
+      --muted: #A3A3AD;
+      --border: rgba(255, 255, 255, 0.09);
+      --font-main: 'Century Gothic', 'Questrial', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-main);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-black);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 0%, #1a0507 0%, var(--bg-black) 55%);
+      color: var(--white);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ================= 1. TOP MOVING RED MARQUEE ================= */
+    .top-marquee {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 36px;
+      background: linear-gradient(90deg, #b8060f 0%, var(--red) 50%, #b8060f 100%);
+      color: var(--white);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 4px 20px rgba(229, 9, 20, 0.45);
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 24s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    .marquee-item {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      padding: 0 28px;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .marquee-dot {
+      color: var(--gold-light);
+      font-size: 0.9rem;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ================= 2. NAVBAR ================= */
+    header.navbar {
+      position: fixed;
+      top: 36px;
+      left: 0;
+      width: 100%;
+      z-index: 999;
+      background: rgba(7, 7, 7, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    .nav-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 2px solid var(--red);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 14px var(--red-glow);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .nav-badge img {
+      width: 82%;
+      height: 82%;
+      object-fit: contain;
+    }
+
+    .nav-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+    }
+
+    /* Pulsing Buttons */
+    .btn-pulse {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--red);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      animation: buttonPulse 2.4s infinite;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .btn-pulse:hover {
+      background: var(--red-bright);
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-dark), var(--gold), var(--gold-light));
+      color: #070707;
+      border: none;
+      animation: goldPulse 2.6s infinite;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    @keyframes buttonPulse {
+      0% { box-shadow: 0 0 0 0 rgba(229, 9, 20, 0.7); }
+      70% { box-shadow: 0 0 0 14px rgba(229, 9, 20, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(229, 9, 20, 0); }
+    }
+
+    @keyframes goldPulse {
+      0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.65); }
+      70% { box-shadow: 0 0 0 14px rgba(212, 175, 55, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+    }
+
+    /* ================= 3. HERO & FLOATING GLOWING NN LOGO ================= */
+    .hero {
+      padding: 150px 5% 85px;
+      min-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      background: radial-gradient(circle, rgba(229, 9, 20, 0.22) 0%, transparent 70%);
+      top: 18%;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Floating Up-Down + Red Glow NN Logo Container */
+    .nn-logo-stage {
+      position: relative;
+      z-index: 2;
+      margin-bottom: 28px;
+      animation: floatLogo 3.6s ease-in-out infinite;
+    }
+
+    .nn-logo-emblem {
+      width: 138px;
+      height: 138px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 3px solid var(--red);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      animation: redAuraGlow 2.8s ease-in-out infinite alternate;
+      position: relative;
+    }
+
+    .nn-logo-emblem::after {
+      content: "";
+      position: absolute;
+      inset: -9px;
+      border-radius: 50%;
+      border: 1px dashed rgba(212, 175, 55, 0.55);
+      animation: spinSlow 18s linear infinite;
+    }
+
+    .nn-logo-emblem img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    @keyframes floatLogo {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-14px); }
+    }
+
+    @keyframes redAuraGlow {
+      0% {
+        box-shadow: 0 0 22px rgba(229, 9, 20, 0.65), 0 0 48px rgba(229, 9, 20, 0.35);
+      }
+      100% {
+        box-shadow: 0 0 36px rgba(255, 30, 39, 0.95), 0 0 75px rgba(229, 9, 20, 0.6);
+      }
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .hero-eyebrow {
+      position: relative;
+      z-index: 2;
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      position: relative;
+      z-index: 2;
+      font-size: clamp(2.4rem, 7vw, 5rem);
+      font-weight: 700;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: var(--red);
+      text-shadow: 0 0 26px rgba(229, 9, 20, 0.5);
+    }
+
+    .hero-sub {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.3vw, 1.18rem);
+      letter-spacing: 0.6px;
+      margin-bottom: 32px;
+    }
+
+    .hero-pillars {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .pillar-pill {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    .pillar-pill strong {
+      color: var(--gold);
+    }
+
+    .hero-actions {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    /* ================= SECTION COMMON ================= */
+    section {
+      padding: 80px 5%;
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-tag {
+      color: var(--gold);
+      font-size: 0.8rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      max-width: 620px;
+      margin: 12px auto 0;
+      font-size: 0.98rem;
+    }
+
+    /* ================= 4. 5 BUSINESS DIVISIONS (LIFT ON HOVER) ================= */
+    .divisions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .division-card {
+      background: linear-gradient(160deg, var(--bg-elevated) 0%, var(--bg-card) 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s ease,
+                  box-shadow 0.35s ease;
+    }
+
+    /* Cards Lift Up on Hover */
+    .division-card:hover {
+      transform: translateY(-12px);
+      border-color: var(--red);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8), 0 0 26px rgba(229, 9, 20, 0.28);
+    }
+
+    .division-card.gold-accent:hover {
+      border-color: var(--gold);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8), 0 0 26px rgba(212, 175, 55, 0.28);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .card-num {
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .card-badge {
+      font-size: 0.72rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(229, 9, 20, 0.14);
+      color: #ff6b72;
+      border: 1px solid rgba(229, 9, 20, 0.35);
+    }
+
+    .card-badge.gold {
+      background: rgba(212, 175, 55, 0.15);
+      color: var(--gold-light);
+      border-color: rgba(212, 175, 55, 0.4);
+    }
+
+    .division-card h3 {
+      font-size: 1.4rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .division-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    .service-tags {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .service-tags li {
+      font-size: 0.76rem;
+      letter-spacing: 0.8px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--white);
+    }
+
+    .card-cta {
+      width: 100%;
+      padding: 11px 16px;
+      font-size: 0.8rem;
+    }
+
+    /* ================= 5. CONSTRUCTION TEASER ("YE CHAT H") ================= */
+    .construction-box {
+      background: linear-gradient(135deg, #121215 0%, #0b0b0d 100%);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 22px;
+      padding: 36px 28px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(229, 9, 20, 0.16);
+      border: 1px solid var(--red);
+      color: var(--white);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .blink-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--red-bright);
+      animation: blink 1.2s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+
+    .construction-copy h3 {
+      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .construction-copy p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .roadmap-steps {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .roadmap-item {
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--gold);
+      padding: 12px 14px;
+      border-radius: 8px;
+    }
+
+    .roadmap-item span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--gold);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .roadmap-item strong {
+      font-size: 0.92rem;
+      letter-spacing: 0.5px;
+    }
+
+    .roof-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      min-height: 250px;
+      background: #17171b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .roof-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .roof-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(7,7,7,0.92) 0%, rgba(7,7,7,0.2) 60%, transparent 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px;
+    }
+
+    .roof-overlay span {
+      color: var(--gold-light);
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .roof-overlay strong {
+      font-size: 1.05rem;
+      letter-spacing: 1px;
+    }
+
+    /* ================= 6. DONATION SECTION — ROTATING GOLD RUPEE COIN ================= */
+    .donation-section {
+      background: radial-gradient(circle at center, rgba(212, 175, 55, 0.14) 0%, var(--bg-card) 70%);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 24px;
+      padding: 48px 28px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .coin-stage {
+      perspective: 900px;
+      width: 130px;
+      height: 130px;
+      margin: 0 auto 24px;
+    }
+
+    .gold-coin {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, var(--gold-light), var(--gold) 55%, var(--gold-dark) 100%);
+      border: 4px solid #FFF2B2;
+      box-shadow: 0 0 35px rgba(212, 175, 55, 0.65), inset 0 0 18px rgba(120, 75, 0, 0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: rotateGoldCoin 4.2s linear infinite;
+      transform-style: preserve-3d;
+      overflow: hidden;
+    }
+
+    .gold-coin img {
+      width: 85%;
+      height: 85%;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .rupee-glyph {
+      font-size: 4rem;
+      font-weight: 700;
+      color: #2b1a00;
+      text-shadow: 0 2px 0 rgba(255, 255, 255, 0.65);
+      user-select: none;
+    }
+
+    @keyframes rotateGoldCoin {
+      0% { transform: rotateY(0deg); }
+      100% { transform: rotateY(360deg); }
+    }
+
+    .donation-section h2 {
+      font-size: clamp(1.7rem, 4vw, 2.5rem);
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 12px;
+    }
+
+    .donation-section p {
+      max-width: 620px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+    }
+
+    /* ================= 7. FRANCHISE SECTION — GLOWING RED ================= */
+    .franchise-section {
+      background: linear-gradient(145deg, #240407 0%, #120305 55%, #09090b 100%);
+      border: 2px solid var(--red);
+      border-radius: 24px;
+      padding: 52px 28px;
+      text-align: center;
+      position: relative;
+      animation: franchiseRedGlow 2.6s ease-in-out infinite alternate;
+    }
+
+    @keyframes franchiseRedGlow {
+      0% {
+        box-shadow: 0 0 24px rgba(229, 9, 20, 0.35), inset 0 0 24px rgba(229, 9, 20, 0.15);
+      }
+      100% {
+        box-shadow: 0 0 54px rgba(255, 30, 39, 0.75), inset 0 0 38px rgba(229, 9, 20, 0.32);
+      }
+    }
+
+    .franchise-section .section-tag {
+      color: #ff6b72;
+    }
+
+    .franchise-section h2 {
+      font-size: clamp(1.8rem, 4.5vw, 2.9rem);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .franchise-section p {
+      max-width: 680px;
+      margin: 0 auto 28px;
+      color: #e2d6d7;
+    }
+
+    .franchise-perks {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .franchise-perks span {
+      background: rgba(229, 9, 20, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* ================= 8. FOOTER ================= */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 48px 5% 36px;
+      text-align: center;
+      background: #050506;
+      margin-top: 40px;
+    }
+
+    .footer-brand {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .footer-brand span {
+      color: var(--red);
+    }
+
+    .footer-meta {
+      color: var(--muted);
+      font-size: 0.88rem;
+      max-width: 580px;
+      margin: 0 auto 20px;
+    }
+
+    .footer-copy {
+      color: #666670;
+      font-size: 0.78rem;
+      letter-spacing: 1px;
+    }
+
+    /* ================= RESPONSIVE MOBILE TUNING ================= */
+    @media (max-width: 820px) {
+      .nav-links {
+        display: none;
+      }
+      .construction-box {
+        grid-template-columns: 1fr;
+      }
+      .roadmap-steps {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 </head>
 <body>
 
-<div class="top"><span>★ NOYAM NIMANEZ • ROORKEE • TATTOO • BIKE MODIFICATION • CAR MODIFICATION • CLOTHING • FRANCHISE AVAILABLE • NOYAM NIMANEZ • ROORKEE ★</span></div>
-
-<header>
-  <div class="logo-nn">NN</div>
-  <div class="logo-text">NOYAM NIMANEZ</div>
-  <p>TATTOO • BIKE MODIFICATION • CAR MODIFICATION • CLOTHING • ROORKEE</p>
-</header>
-
-<div class="hero">
-  <h2 class="gothic">Ek Shop Nahi.<br><span>Ek Brand Hai.</span></h2>
-  <p>Tattoo Studio Roorkee • Bike Modification Roorkee • Car Modification Roorkee • Clothing<br>Ab ek hi jagah, ek hi brand - NOYAM NIMANEZ.</p>
-  <a class="btn" href="https://wa.me/91XXXXXXXXXX">Book On WhatsApp →</a>
-  <a class="btn btn-gold" href="tel:XXXXXXXXXX">Call Now</a>
-</div>
-
-<div class="wrap">
-  <div class="kicker">OUR 4 BUSINESS</div>
-  <h3 class="gothic">4 Kaam. 1 Jagah.</h3>
-  <div class="grid">
-    <div class="card"><span>✍️</span><b>Tattoo Studio</b><p><b>Tattoo Studio Roorkee</b><br>Custom Tattoo, Portrait, Cover-Up, Piercing. 100% Hygiene, New Needle Every Time.</p></div>
-    <div class="card"><span>🏍️</span><b>Bike Modification</b><p><b>Bike Modification Roorkee</b><br>Full Bike Modification, Custom Paint, Exhaust, Accessories. Apni bike ko banao alag.</p></div>
-    <div class="card"><span>🚗</span><b>Car Modification</b><p><b>Car Modification Roorkee</b><br>Full Car Modification, Wrapping, Interior, Lighting. Apni car ko banao Premium.</p></div>
-    <div class="card"><span>👑</span><b>Clothing</b><p><b>Clothing - NOYAM NIMANEZ</b><br>Premium Clothing Brand. Streetwear, Oversized, Limited Drops.</p></div>
+  <!-- 1. TOP MOVING RED MARQUEE -->
+  <div class="top-marquee" role="region" aria-label="Brand Announcements">
+    <div class="marquee-track">
+      <span class="marquee-item">NOYAM NIMANEZ <span class="marquee-dot">✦</span> ROORKEE FLAGSHIP OPENING SOON</span>
+      <span class="marquee-item">TATTOO STUDIO ROORKEE <span class="marquee-dot">✦</span> BIKE MODIFICATION <span class="marquee-dot">✦</span> CAR MODIFICATION</span>
+      <span class="marquee-item">LIMITED STREETWEAR DROPS 👑 <span class="marquee-dot">✦</span> FRANCHISE OPEN — ROORKEE TO DELHI</span>
+      <!-- Duplicate for seamless infinite loop -->
+      <span class="marquee-item">NOYAM NIMANEZ <span class="marquee-dot">✦</span> ROORKEE FLAGSHIP OPENING SOON</span>
+      <span class="marquee-item">TATTOO STUDIO ROORKEE <span class="marquee-dot">✦</span> BIKE MODIFICATION <span class="marquee-dot">✦</span> CAR MODIFICATION</span>
+      <span class="marquee-item">LIMITED STREETWEAR DROPS 👑 <span class="marquee-dot">✦</span> FRANCHISE OPEN — ROORKEE TO DELHI</span>
+    </div>
   </div>
-</div>
 
-<div class="wrap">
-  <div class="donation">
-    <div class="coin">🪙</div>
-    <div class="kicker" style="color:#ffd700;">DONATION • SUPPORT THE BRAND</div>
-    <h3 class="gothic">Yellow Rupee Donation</h3>
-    <p>Support NOYAM NIMANEZ. Your donation helps us grow.<br><b style="color:#ffd700;font-size:22px;">₹ - Yellow Rupee</b><br>Har ₹ kaam aayega bhai.</p>
-    <a class="btn btn-gold" href="https://wa.me/91XXXXXXXXXX">Donate ₹ - Support Us →</a>
-  </div>
-</div>
+  <!-- 2. NAVBAR -->
+  <header class="navbar">
+    <a href="#top" class="nav-brand">
+      <div class="nav-badge">
+        <!-- TODO: Replace src with his actual NN logo file path (e.g., assets/nn-logo.png) -->
+        <img src="nn-logo.png" alt="NN Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <span style="display:none; color:#E50914; font-weight:700; font-size:1rem; letter-spacing:-1px;">NN</span>
+      </div>
+      <span class="nav-title">NOYAM NIMANEZ</span>
+    </a>
 
-<div class="wrap">
-  <div class="franchise">
-    <div class="kicker" style="color:#fff;">JOIN THE BRAND</div>
-    <h3 class="gothic">Franchise Available</h3>
-    <p style="color:#fff;font-size:15px;line-height:1.7;max-width:600px;margin:10px auto;">NOYAM NIMANEZ ka Franchise lo. Tattoo + Bike + Car + Clothing - 4 Business ek saath.</p>
-    <a class="btn" style="background:#fff;color:#ff0000;animation:none;" href="https://wa.me/91XXXXXXXXXX">Apply For Franchise →</a>
-  </div>
-</div>
+    <nav class="nav-links">
+      <a href="#divisions">5 Divisions</a>
+      <a href="#flagship">Roorkee Hub</a>
+      <a href="#donation">Donation</a>
+      <a href="#franchise">Franchise</a>
+    </nav>
 
-<div class="wrap">
-  <div class="info">
-    <h3>Visit The Studio</h3>
-    <p><b>📍</b> [Laxman ka Address - Roorkee]</p>
-    <p><b>📞</b> [Number] &nbsp; | &nbsp; <b>⏰</b> [Timing]</p>
-    <a class="btn" style="background:#000;color:#fff;animation:none;" href="https://maps.google.com/?q=NOYAM+NIMANEZ+Roorkee">Get Directions →</a>
-  </div>
-</div>
+    <a href="#franchise" class="btn-pulse" style="padding: 9px 18px; font-size: 0.76rem;">Partner With Us</a>
+  </header>
 
-<footer>© NOYAM NIMANEZ - Roorkee | NN Logo • Gothic Font • Yellow Rupee Donation<br>Premium Website by InkVeda Studio</footer>
+  <!-- 3. HERO WITH FLOATING GLOWING NN LOGO -->
+  <main id="top">
+    <section class="hero">
+      <div class="nn-logo-stage">
+        <div class="nn-logo-emblem">
+          <!-- TODO: Place his red-on-white NN logo photo in the same folder as 'nn-logo.png' -->
+          <img src="nn-logo.png" alt="NOYAM NIMANEZ Official Emblem" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; width:100%; height:100%; align-items:center; justify-content:center; color:#E50914; font-size:3.1rem; font-weight:700; letter-spacing:-3px;">NN</div>
+        </div>
+      </div>
 
+      <span class="hero-eyebrow">Roorkee Flagship • Next Stop Delhi</span>
+      <h1>NOYAM <span>NIMANEZ</span></h1>
+      <p class="hero-sub">
+        One powerhouse custom lifestyle house uniting precision tattoo artistry, bespoke bike &amp; car modifications, limited streetwear drops, and nationwide franchise partnerships.
+      </p>
+
+      <div class="hero-pillars">
+        <span class="pillar-pill"><strong>01</strong> Tattoo Studio</span>
+        <span class="pillar-pill"><strong>02</strong> Bike Mod</span>
+        <span class="pillar-pill"><strong>03</strong> Car Mod</span>
+        <span class="pillar-pill"><strong>04</strong> Clothing 👑</span>
+        <span class="pillar-pill"><strong>05</strong> Franchise</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#divisions" class="btn-pulse">Explore 5 Divisions</a>
+        <a href="#franchise" class="btn-outline">Franchise Inquiry</a>
+      </div>
+    </section>
+
+    <!-- 4. THE 5 BUSINESS DIVISIONS -->
+    <section id="divisions">
+      <div class="section-head">
+        <span class="section-tag">5 Pillars • 1 Identity</span>
+        <h2>Our Business Divisions</h2>
+        <p>Built for enthusiasts who refuse stock builds, ordinary ink, or mass-market fashion.</p>
+      </div>
+
+      <div class="divisions-grid">
+        <!-- 01. Tattoo Studio -->
+        <article class="division-card reveal-card">
+          <div>
+            <div class="card-top">
+              <span class="card-num">01 / INK</span>
+              <span class="card-badge">Roorkee Studio</span>
+            </div>
+            <h3>Tattoo Studio</h3>
+            <p>Sterile, high-precision tattoo artistry tailored to your story—from hyper-detailed portraits to bold cover-ups.</p>
+            <ul class="service-tags">
+              <li>Custom Tattoo</li>
+              <li>Portrait Realism</li>
+              <li>Cover-Up</li>
+              <li>Body Piercing</li>
+            </ul>
+          </div>
+          <button class="btn-pulse card-cta" onclick="inquireWhatsApp('Tattoo Studio Roorkee')">Book Tattoo Consultation</button>
+        </article>
+
+        <!-- 02. Bike Modification -->
+        <article class="division-card reveal-card">
+          <div>
+            <div class="card-top">
+              <span class="card-num">02 / MOTO</span>
+              <span class="card-badge">Roorkee Garage</span>
+            </div>
+            <h3>Bike Modification</h3>
+            <p>Street-dominating custom motorcycle builds engineered for aggressive stance, sound, and finish.</p>
+            <ul class="service-tags">
+              <li>Full Bike Mod</li>
+              <li>Custom Paint</li>
+              <li>Performance Exhaust</li>
+              <li>Cafe &amp; Cruiser Builds</li>
+            </ul>
+          </div>
+          <button class="btn-pulse card-cta" onclick="inquireWhatsApp('Bike Modification Roorkee')">Book Bike Build</button>
+        </article>
+
+        <!-- 03. Car Modification -->
+        <article class="division-card reveal-card">
+          <div>
+            <div class="card-top">
+              <span class="card-num">03 / AUTO</span>
+              <span class="card-badge">Roorkee Garage</span>
+            </div>
+            <h3>Car Modification</h3>
+            <p>Head-turning exterior styling, showroom-grade vinyl wraps, and bespoke cabin transformations.</p>
+            <ul class="service-tags">
+              <li>Full Car Mod</li>
+              <li>Vinyl Wrapping</li>
+              <li>Custom Interior</li>
+              <li>Body Kits &amp; Lighting</li>
+            </ul>
+          </div>
+          <button class="btn-pulse card-cta" onclick="inquireWhatsApp('Car Modification Roorkee')">Book Car Build</button>
+        </article>
+
+        <!-- 04. Clothing -->
+        <article class="division-card gold-accent reveal-card">
+          <div>
+            <div class="card-top">
+              <span class="card-num">04 / APPAREL</span>
+              <span class="card-badge gold">👑 Limited Drops</span>
+            </div>
+            <h3>Premium Clothing</h3>
+            <p>Heavyweight streetwear engineered in small batches—built to wear from the tattoo chair to midnight rides.</p>
+            <ul class="service-tags">
+              <li>Premium Streetwear</li>
+              <li>Limited Drops</li>
+              <li>Signature Oversized</li>
+              <li>Exclusive Merch</li>
+            </ul>
+          </div>
+          <button class="btn-pulse btn-gold card-cta" onclick="inquireWhatsApp('Premium Clothing Limited Drop')">Join Drop Waitlist</button>
+        </article>
+
+        <!-- 05. Franchise -->
+        <article class="division-card reveal-card">
+          <div>
+            <div class="card-top">
+              <span class="card-num">05 / EXPANSION</span>
+              <span class="card-badge">Now Open</span>
+            </div>
+            <h3>Brand Franchise</h3>
+            <p>Launch an official NOYAM NIMANEZ studio and custom hub in your city with our complete operational blueprint.</p>
+            <ul class="service-tags">
+              <li>Franchise Available</li>
+              <li>Roorkee to Delhi</li>
+              <li>Turnkey Setup</li>
+              <li>Brand &amp; Supply Rights</li>
+            </ul>
+          </div>
+          <button class="btn-pulse card-cta" onclick="inquireWhatsApp('NOYAM NIMANEZ Franchise')">Apply For Franchise</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. ROORKEE CONSTRUCTION TEASER ("YE CHAT H") -->
+    <section id="flagship">
+      <div class="construction-box reveal-card">
+        <div class="construction-copy">
+          <div class="status-pill">
+            <span class="blink-dot"></span> Flagship Under Construction — Roorkee
+          </div>
+          <h3>Built From Concrete &amp; Steel</h3>
+          <p>
+            Our flagship Roorkee headquarters is actively under construction—engineered from the roof down to house sterile tattoo suites, custom bike &amp; car bays, and our streetwear showroom under one roof.
+          </p>
+          <div class="roadmap-steps">
+            <div class="roadmap-item">
+              <span>Phase 01 — Current</span>
+              <strong>Roorkee Flagship Build-Out</strong>
+            </div>
+            <div class="roadmap-item">
+              <span>Phase 02 — Next</span>
+              <strong>Grand Launch &amp; First Drop</strong>
+            </div>
+            <div class="roadmap-item">
+              <span>Phase 03 — Expansion</span>
+              <strong>New Delhi Flagship Hub</strong>
+            </div>
+            <div class="roadmap-item">
+              <span>Phase 04 — Network</span>
+              <strong>Pan-India Franchise Rollout</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="roof-frame">
+          <!-- TODO: Save his construction roof photo ('Ye chat h') as 'roof-construction.jpg' in the same folder -->
+          <img src="roof-construction.jpg" alt="NOYAM NIMANEZ Roorkee Flagship Under Construction" onerror="this.style.display='none';" />
+          <div class="roof-overlay">
+            <span>Site Progress • Roorkee, Uttarakhand</span>
+            <strong>Flagship Roof &amp; Structure In Progress</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DONATION SECTION — ROTATING GOLD RUPEE COIN -->
+    <section id="donation">
+      <div class="donation-section reveal-card">
+        <div class="coin-stage">
+          <div class="gold-coin">
+            <!-- TODO: Save his Yellow Rupee photo as 'yellow-rupee.png' OR keep this 3D metallic Gold Rupee coin -->
+            <img src="yellow-rupee.png" alt="Gold Rupee Donation Coin" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span class="rupee-glyph" style="display:none;">₹</span>
+          </div>
+        </div>
+
+        <span class="section-tag">Community &amp; Purpose</span>
+        <h2>Support The Movement</h2>
+        <p>
+          Every rupee fuels grassroots creative talent, community drives, and independent art initiatives backed by NOYAM NIMANEZ as we grow from Roorkee to Delhi.
+        </p>
+        <button class="btn-pulse btn-gold" onclick="inquireWhatsApp('Community Donation Support')">Contribute With Gold ₹</button>
+      </div>
+    </section>
+
+    <!-- 7. GLOWING RED FRANCHISE SECTION -->
+    <section id="franchise">
+      <div class="franchise-section reveal-card">
+        <span class="section-tag">High-Growth Lifestyle Model</span>
+        <h2>Own A NOYAM NIMANEZ Franchise</h2>
+        <p>
+          Partner with a bold, multi-revenue custom brand. Starting in Roorkee and expanding rapidly toward Delhi, we offer territory partners complete branding, studio &amp; garage setup guidance, streetwear inventory, and launch marketing.
+        </p>
+        <div class="franchise-perks">
+          <span>✦ Multi-Service Revenue</span>
+          <span>✦ Complete Studio &amp; Garage Blueprint</span>
+          <span>✦ Exclusive Apparel Supply</span>
+          <span>✦ Priority Delhi &amp; North India Territories</span>
+        </div>
+        <button class="btn-pulse" onclick="inquireWhatsApp('Franchise Partnership Inquiry')">Request Franchise Deck</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer>
+    <div class="footer-brand">NOYAM <span>NIMANEZ</span></div>
+    <p class="footer-meta">
+      <!-- TODO: Update with exact Roorkee Street Address, Phone Number & Timings once client sends them -->
+      Flagship Hub: Roorkee, Uttarakhand (Opening Soon) • Expanding to Delhi<br />
+      Tattoo Studio Roorkee • Bike Modification Roorkee • Car Modification Roorkee • Limited Clothing • Franchise
+    </p>
+    <p class="footer-copy">© 2026 NOYAM NIMANEZ. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // ================= WHATSAPP INQUIRY ROUTER =================
+    // TODO: Replace '919999999999' with client's 10-digit WhatsApp number prefixed by 91
+    const CLIENT_WHATSAPP = "919999999999";
+
+    function inquireWhatsApp(serviceName) {
+      const msg = encodeURIComponent(
+        `Hello NOYAM NIMANEZ! I visited your website and want details regarding: *${serviceName}* (Roorkee / Delhi).`
+      );
+      window.open(`https://wa.me/${CLIENT_WHATSAPP}?text=${msg}`, "_blank", "noopener");
+    }
+
+    // ================= GSAP SCROLL REVEALS =================
+    window.addEventListener("DOMContentLoaded", () => {
+      if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.from(".hero h1, .hero-sub, .hero-pillars, .hero-actions", {
+          y: 28,
+          opacity: 0,
+          duration: 0.85,
+          stagger: 0.12,
+          ease: "power3.out"
+        });
+
+        gsap.utils.toArray(".reveal-card").forEach((card) => {
+          gsap.from(card, {
+            y: 36,
+            opacity: 0,
+            duration: 0.75,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: card,
+              start: "top 86%",
+              once: true
+            }
+          });
+        });
+      }
+    });
+  </script>
 </body>
 </html>
